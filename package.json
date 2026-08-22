@@ -1,0 +1,20 @@
+{
+  "name": "week-13-day-2-assignment",
+  "version": "1.0.0",
+  "description": "Week 13 Day 2 — prompt engineering: personas, patterns, and a testing harness",
+  "main": "test-harness.js",
+  "scripts": {
+    "personas": "node personas.js",
+    "patterns": "node patterns.js",
+    "harness": "node test-harness.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.116.0",
+    "dotenv": "^17.4.2",
+    "openai": "^7.4.0"
+  }
+}
